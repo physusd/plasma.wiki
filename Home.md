@@ -1,10 +1,1 @@
-## Minutes
-
-[2014](https://github.com/physusd/gest/wiki/2014)
-
-## Members
-
-* Dongming Mei
-* Jing Liu
-* Hao Mei
-* Wenzhao Wei
+These are the wiki pages to facilitate the development of gest - germanium detector simulation toolkit.
