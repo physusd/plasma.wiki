@@ -1,1 +1,1 @@
-[2014](https://github.com/physusd/gest/wiki/minutes/2014)
+* [2014/09/22](../20140922)
