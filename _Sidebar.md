@@ -1,2 +1,2 @@
-* [Minutes](https://github.com/physusd/gest/wiki/minutes)
-* [Members](https://github.com/physusd/gest/wiki/members)
+* [Minutes](https://github.com/physusd/gest/wiki/Minutes)
+* [Members](https://github.com/physusd/gest/wiki/Members)
