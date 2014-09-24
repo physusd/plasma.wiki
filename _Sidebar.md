@@ -1,2 +1,2 @@
-* [Minutes](../wiki/Minutes)
+* [Logs](../wiki/Logs)
 * [Members](../wiki/Members)
