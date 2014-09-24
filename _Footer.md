@@ -1,1 +1,1 @@
-            [Logs](../wiki/Logs) | [Members](../wiki/Members)
+[Logs](../wiki/Logs) | [Members](../wiki/Members)
