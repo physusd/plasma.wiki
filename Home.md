@@ -1,1 +1,1 @@
-These are the wiki pages to facilitate the development of gest - germanium detector simulation toolkit.
+These are the wiki pages to facilitate the modeling of plasma effect in germanium.
